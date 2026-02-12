@@ -1,0 +1,14 @@
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\VaelorinGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\VaelorinGame.AssemblyInfoInputs.cache
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\VaelorinGame.AssemblyInfo.cs
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\VaelorinGame.csproj.CoreCompileInputs.cache
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\bin\Debug\net8.0\VaelorinGame.exe
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\bin\Debug\net8.0\VaelorinGame.deps.json
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\bin\Debug\net8.0\VaelorinGame.runtimeconfig.json
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\bin\Debug\net8.0\VaelorinGame.dll
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\bin\Debug\net8.0\VaelorinGame.pdb
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\VaelorinGame.dll
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\refint\VaelorinGame.dll
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\VaelorinGame.pdb
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\VaelorinGame.genruntimeconfig.cache
+C:\Users\cn235\OneDrive\Masaüstü\RolePlayChatGpt\RolePlayChatGpt\obj\Debug\net8.0\ref\VaelorinGame.dll

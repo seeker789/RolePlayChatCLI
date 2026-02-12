@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\models\\playerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\models\\playerstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\engine\\portraitengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\engine\\portraitengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\engine\\chatengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\engine\\chatengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\engine\\explorationengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\engine\\explorationengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\RolePlayChatGpt.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\RolePlayChatGpt.csproj|solutionrelative:roleplaychatgpt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\engine\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\engine\\commands.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\models\\memorystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\models\\memorystate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\vaeloringame.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\vaeloringame.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\gamedata\\world.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\gamedata\\world.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\models\\worldstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\models\\worldstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\models\\savedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\models\\savedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\models\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\models\\monster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\models\\location.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\models\\charactercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\models\\charactercard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\gamedata\\monsters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\gamedata\\monsters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\gamedata\\locations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\gamedata\\locations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\gamedata\\characters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\gamedata\\characters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\engine\\saveloadengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\engine\\saveloadengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\engine\\encounterengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\engine\\encounterengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|c:\\users\\cn235\\onedrive\\masa\u00FCst\u00FC\\roleplaychatgpt\\roleplaychatgpt\\engine\\combatengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54C471E4-4D7D-41BC-BF62-C0954B2134F9}|RolePlayChatGpt\\VaelorinGame.csproj|solutionrelative:roleplaychatgpt\\engine\\combatengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PortraitEngine.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\PortraitEngine.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Engine\\PortraitEngine.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\PortraitEngine.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Engine\\PortraitEngine.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAmwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T19:01:53.935Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "World.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\World.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\GameData\\World.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\World.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\GameData\\World.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:19:05.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RolePlayChatGpt",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\VaelorinGame.csproj",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\VaelorinGame.csproj",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\VaelorinGame.csproj",
+              "RelativeToolTip": "RolePlayChatGpt\\VaelorinGame.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-14T18:13:44.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Program.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Program.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Program.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:13:22.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Commands.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\Commands.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Engine\\Commands.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\Commands.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Engine\\Commands.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwDIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:17:52.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatEngine.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\ChatEngine.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Engine\\ChatEngine.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\ChatEngine.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Engine\\ChatEngine.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAmwLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:17:36.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MemoryState.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\MemoryState.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Models\\MemoryState.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\MemoryState.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Models\\MemoryState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:19:32.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerState.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\PlayerState.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Models\\PlayerState.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\PlayerState.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Models\\PlayerState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:19:48.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExplorationEngine.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\ExplorationEngine.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Engine\\ExplorationEngine.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\ExplorationEngine.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Engine\\ExplorationEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:18:20.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorldState.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\WorldState.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Models\\WorldState.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\WorldState.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Models\\WorldState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:20:02.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SaveData.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\SaveData.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Models\\SaveData.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\SaveData.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Models\\SaveData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:19:55.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Monster.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\Monster.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Models\\Monster.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\Monster.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Models\\Monster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:19:42.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Location.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\Location.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Models\\Location.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\Location.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Models\\Location.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:19:24.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CharacterCard.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\CharacterCard.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Models\\CharacterCard.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Models\\CharacterCard.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Models\\CharacterCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:19:13.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Monsters.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\Monsters.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\GameData\\Monsters.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\Monsters.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\GameData\\Monsters.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:18:57.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Locations.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\Locations.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\GameData\\Locations.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\Locations.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\GameData\\Locations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:18:51.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Characters.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\Characters.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\GameData\\Characters.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\GameData\\Characters.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\GameData\\Characters.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:18:42.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SaveLoadEngine.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\SaveLoadEngine.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Engine\\SaveLoadEngine.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\SaveLoadEngine.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Engine\\SaveLoadEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:18:33.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EncounterEngine.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\EncounterEngine.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Engine\\EncounterEngine.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\EncounterEngine.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Engine\\EncounterEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:18:11.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CombatEngine.cs",
+              "DocumentMoniker": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\CombatEngine.cs",
+              "RelativeDocumentMoniker": "RolePlayChatGpt\\Engine\\CombatEngine.cs",
+              "ToolTip": "C:\\Users\\cn235\\OneDrive\\Masa\u00FCst\u00FC\\RolePlayChatGpt\\RolePlayChatGpt\\Engine\\CombatEngine.cs",
+              "RelativeToolTip": "RolePlayChatGpt\\Engine\\CombatEngine.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAywEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T18:18:05.278Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
